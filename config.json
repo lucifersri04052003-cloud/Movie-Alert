@@ -1,9 +1,9 @@
 {
   "detector": "venue_date",
-  "movie": "Idupu Kayitham",
-  "requested_date": "20261211",
-  "venue_code": "MRSE",
-  "venue_label": "Mukta A2 Cinemas: RSR Square Mall, Kadapa",
-  "url_template": "https://in.bookmyshow.com/movies/kadapa/idupu-kayitham/buytickets/ET00526528/{date}",
+  "movie": "Avengers: Doomsday",
+  "requested_date": "20261217",
+  "venue_code": "PGRC",
+  "venue_label": "PGR Cinemas A/C 4K Dolby Atmos: Tirupati",
+  "url_template": "https://in.bookmyshow.com/movies/tirupati/avengers-doomsday/buytickets/ET00526287/{date}",
   "min_references": 10
 }
